@@ -1,5 +1,7 @@
 # FAKE GYM PASS
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 # 中山大学体育场馆管理与预订系统已全新改版，由于本人精力有限，暂停开发本项目
 
 <span style="color: red;">**警告：近期发现体育馆工作人员开始检查订单号码或二维码正确性的情况，因此请谨慎使用本项目，以免造成不必要的麻烦。**</span>
